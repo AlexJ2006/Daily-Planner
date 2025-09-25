@@ -1,0 +1,14 @@
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/bin/Debug/net8.0/LabSession1
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/bin/Debug/net8.0/LabSession1.deps.json
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/bin/Debug/net8.0/LabSession1.runtimeconfig.json
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/bin/Debug/net8.0/LabSession1.dll
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/bin/Debug/net8.0/LabSession1.pdb
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/LabSession1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/LabSession1.AssemblyInfoInputs.cache
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/LabSession1.AssemblyInfo.cs
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/LabSession1.csproj.CoreCompileInputs.cache
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/LabSession1.dll
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/refint/LabSession1.dll
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/LabSession1.pdb
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/LabSession1.genruntimeconfig.cache
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/ref/LabSession1.dll
