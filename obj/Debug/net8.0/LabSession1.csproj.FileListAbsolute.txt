@@ -12,3 +12,4 @@
 /Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/LabSession1.pdb
 /Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/LabSession1.genruntimeconfig.cache
 /Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/ref/LabSession1.dll
+/Users/alexjakeman/Desktop/Systems Programming/LabSession1/LabSession1/obj/Debug/net8.0/LabSession1.sourcelink.json
